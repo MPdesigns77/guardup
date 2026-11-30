@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{{ page.title }}</title>
+<meta name="description" content="Guard Up: Screen Time &amp; Faith. The screen-time app you don't do alone.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700&family=Fredoka:wght@600;700&family=Lora:ital@1&display=swap" rel="stylesheet">
+<style>
+:root{--navy:#0C2F60;--porcelain:#FFFEF7;--jasmine:#F5DD72;--ice:#A3CEFF;--honeydew:#D3F3E3;--sky:#3B8FE0}
+*{box-sizing:border-box}
+body{margin:0;font-family:"DM Sans",system-ui,sans-serif;color:var(--navy);background:var(--porcelain);line-height:1.65;font-size:17px}
+a{color:var(--sky)}
+header{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:16px 20px;max-width:860px;margin:0 auto}
+.brand{display:flex;align-items:center;gap:10px;text-decoration:none}
+.lock{width:36px;height:36px}
+.word{font-family:"Fredoka",sans-serif;font-weight:700;font-size:24px;letter-spacing:.5px;line-height:1}
+.word .g{color:var(--sky)} .word .u{color:#E9C43A}
+nav a{color:var(--navy);text-decoration:none;font-weight:500;margin-left:14px;font-size:15px;opacity:.8}
+nav a:hover,nav a.on{opacity:1;text-decoration:underline;text-decoration-color:var(--jasmine);text-decoration-thickness:3px;text-underline-offset:5px}
+main{max-width:760px;margin:0 auto;padding:8px 20px 60px}
+main.doc h1{font-size:34px;margin:24px 0 4px}
+main.doc h2{font-size:22px;margin:36px 0 8px;padding-top:12px;border-top:1px solid rgba(12,47,96,.1)}
+main.doc h3{font-size:18px;margin:22px 0 6px}
+main.doc ul{padding-left:22px} main.doc li{margin:6px 0}
+.credit{margin-top:40px;font-size:13px;opacity:.6;font-style:italic}
+footer{border-top:1px solid rgba(12,47,96,.1);padding:24px 20px;text-align:center;font-size:14px;opacity:.75}
+footer a{color:var(--navy);margin:0 8px}
+.hero{text-align:center;padding:48px 0 24px}
+.hero .lock{width:96px;height:96px}
+.hero .word{font-size:64px;margin:18px 0 6px;display:block}
+.tag{font-size:20px;margin:0 0 6px}
+.verse{font-family:"Lora",serif;font-style:italic;opacity:.75;margin:14px 0 28px}
+.pill{display:inline-block;background:var(--jasmine);color:var(--navy);font-weight:700;padding:14px 26px;border-radius:999px;text-decoration:none}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:14px;margin:36px 0}
+.card{background:#fff;border:1px solid rgba(12,47,96,.08);border-radius:18px;padding:18px;box-shadow:0 6px 20px rgba(12,47,96,.06)}
+.card b{display:block;margin-bottom:4px}
+.card:nth-child(1){background:var(--honeydew)} .card:nth-child(2){background:#EAF4FF} .card:nth-child(3){background:#FFF8D9}
+.links{text-align:center;margin-top:20px} .links a{margin:0 10px;font-weight:500}
+@media (max-width:560px){nav a{margin-left:10px;font-size:14px} .hero .word{font-size:48px} .word{font-size:20px}}
+</style>
+</head>
+<body>
+<header>
+  <a class="brand" href="index.html">{% include lock.svg %}<span class="word"><span class="g">GUARD</span> <span class="u">UP</span></span></a>
+  <nav><a href="support.html"{% if page.nav == 'support' %} class="on"{% endif %}>Support</a><a href="privacy.html"{% if page.nav == 'privacy' %} class="on"{% endif %}>Privacy</a><a href="terms.html"{% if page.nav == 'terms' %} class="on"{% endif %}>Terms</a></nav>
+</header>
+{% if page.nav == 'home' %}{{ content }}{% else %}<main class="doc">
+{{ content }}
+</main>{% endif %}
+<footer>
+  <a href="support.html">Support</a> · <a href="privacy.html">Privacy Policy</a> · <a href="terms.html">Terms of Use</a><br>
+  © 2026 Gabriela Sanchez (Guard Up) · <a href="mailto:guardupapp@gmail.com">guardupapp@gmail.com</a>
+</footer>
+</body>
+</html>
