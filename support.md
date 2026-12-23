@@ -5,7 +5,7 @@ nav: support
 ---
 # Support
 
-Need help with Guard Up? Email us at **[guardupapp@gmail.com](mailto:guardupapp@gmail.com)**. We usually reply within 1–2 days, and we act on safety reports within 24 hours.
+Need help with Guard Up? Email us at **[guardupappp@gmail.com](mailto:guardupappp@gmail.com)**. We usually reply within 1–2 days, and we act on safety reports within 24 hours.
 
 ## Common questions
 
@@ -43,7 +43,7 @@ Ner is an AI Bible guide that runs on your iPhone. Ner is software, not a person
 Ner isn't a counselor, a doctor or a pastor. To report a bad answer, press and hold it, then tap **Report this answer**.
 
 ### Privacy and data requests
-In the app, open the **You** tab and tap **Help & support**, or email **guardupapp@gmail.com** with the subject "Privacy Request." See our [Privacy Policy](privacy.html) for details.
+In the app, open the **You** tab and tap **Help & support**, or email **guardupappp@gmail.com** with the subject "Privacy Request." See our [Privacy Policy](privacy.html) for details.
 
 ## If you're struggling
 Guard Up isn't a crisis service. If you or someone you know is in danger, call your local emergency number (**911** in the U.S. and Canada). To talk to someone, any time:

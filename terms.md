@@ -5,7 +5,7 @@ nav: terms
 ---
 # Terms of Use
 
-**Version 1.1 · Last updated:** December 22, 2026
+**Version 1.1 · Last updated:** December 23, 2026
 
 Guard Up: Screen Time & Faith (the "**App**") and the Guard Up website (together, the "**Service**") are owned and run by Gabriela Sanchez, doing business as Guard Up ("**Guard Up**," "**we**," "**us**" or "**our**"). These Terms of Use ("**Terms**") are a contract between you and us. By using the Service, or by continuing where the App says you agree, you accept these Terms. If you do not agree, please do not use the Service.
 
@@ -25,7 +25,7 @@ In some places, Apple or the App may need to check your age, or get a parent's p
 - You can use Guard Up without an account. You need one to add a partner or back up your streak.
 - Sign-in, partners and streak backup are only offered in the United States for now. We may add more countries.
 - Sign in with your own Apple Account, and do not let anyone else use it. You are responsible for what happens on your account.
-- Tell us right away at guardupapp@gmail.com if you think someone else is using your account.
+- Tell us right away at guardupappp@gmail.com if you think someone else is using your account.
 - You can delete your account at any time in the App (You tab → Delete account).
 
 ## 3. How Guard Up works, and its limits
@@ -112,7 +112,7 @@ You agree to cover our reasonable costs if a claim is brought against us because
 
 ## 14. Disputes and governing law
 
-- **Talk to us first.** If you have a problem, email guardupapp@gmail.com. Most issues can be solved quickly, and we will try in good faith for 30 days before either of us goes to court.
+- **Talk to us first.** If you have a problem, email guardupappp@gmail.com. Most issues can be solved quickly, and we will try in good faith for 30 days before either of us goes to court.
 - **Governing law.** Texas law governs these Terms, without regard to conflict-of-law rules.
 - **Where.** Any dispute will be handled in the state or federal courts in Dallas County, Texas, except that either of us can use small claims court for claims that qualify.
 - **State notices.** California residents may contact the Complaint Assistance Unit of the California Department of Consumer Affairs at 1625 N. Market Blvd., Suite N112, Sacramento, CA 95834, or (800) 952-5210. Residents of states with privacy laws can find their rights in our Privacy Policy.
@@ -127,13 +127,13 @@ You agree to cover our reasonable costs if a claim is brought against us because
 ## 16. General
 
 - **Changes to these Terms.** We may update these Terms. If we make important changes, we will tell you in the App. Using the Service after that means you accept the new Terms, unless the law requires us to ask first.
-- **Accessibility.** We want Guard Up to work for everyone. If something is hard to use, email guardupapp@gmail.com.
+- **Accessibility.** We want Guard Up to work for everyone. If something is hard to use, email guardupappp@gmail.com.
 - **Whole agreement.** These Terms and the Privacy Policy are the full agreement between you and us about the Service. If one part is found unenforceable, the rest still applies. Our not enforcing a part is not a waiver. You may not transfer these Terms; we may.
 - **Copyright.** © 2026 Gabriela Sanchez (Guard Up). All rights reserved.
 
 ## 17. Contact
 
-- **Email:** guardupapp@gmail.com
+- **Email:** guardupappp@gmail.com
 - **Mail:** Gabriela Sanchez (Guard Up), 612 N. Zang Blvd., Dallas, Texas 75208
 
 <p class="credit">Adapted from a template prepared by General Legal, PC (general.legal), released under CC0. It is not legal advice.</p>

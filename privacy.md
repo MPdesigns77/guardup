@@ -5,7 +5,7 @@ nav: privacy
 ---
 # Privacy Policy
 
-**Last updated:** December 22, 2026
+**Last updated:** December 23, 2026
 
 Gabriela Sanchez, doing business as Guard Up ("**Guard Up**," "**we**," "**us**" or "**our**") makes Guard Up: Screen Time & Faith, a screen-time app that helps people limit distracting apps, stay accountable with a partner, and spend time with God. This Privacy Policy explains what personal information we collect through the Guard Up app for iPhone, our website, and our social media pages (together, the "**Service**"), how we use it, and the choices you have.
 
@@ -85,7 +85,7 @@ We share information only as described here:
 
 - **13 and up.** The app asks if you are 13 or older. If you are not, you can't use Guard Up.
 - **Age checks the law requires.** Some places, such as Texas and California, require apps to check age. In the United States, and anywhere else that requires it, the app may ask Apple whether you're 13 or older. The app uses the answer on your iPhone only to follow those laws. It saves only the date and whether you can use Guard Up, not your age range. We don't store the answer on our servers or share it.
-- **Children under 13.** We do not knowingly collect personal information from children under 13. If you believe a child under 13 has an account, email **guardupapp@gmail.com** and we will delete it.
+- **Children under 13.** We do not knowingly collect personal information from children under 13. If you believe a child under 13 has an account, email **guardupappp@gmail.com** and we will delete it.
 - **Teens (13 to 17)** should use Guard Up with a parent or guardian's permission. We never sell teens' personal information or use it for targeted advertising. A parent or guardian can email us with questions or to have their teen's account deleted. We will confirm who they are first.
 - **Outside the United States.** If your country says you must be older than 13 to use an app like this on your own, you need a parent or guardian's OK until you reach that age.
 
@@ -129,7 +129,7 @@ Depending on your country's law (for example in the European Economic Area, the 
 
 ### How to make a request
 
-In the app, go to You → Help & support. If you're signed in, the email it opens includes your account ID, so we can find your account. You can also email **guardupapp@gmail.com** with the subject "Privacy Request." We may ask a few questions to confirm who you are, and we will respond within 30 days. You can use an authorized agent if you give them written permission. If we deny your request, you can appeal by replying to our decision with the subject "Appeal." We will not treat you differently for using your rights.
+In the app, go to You → Help & support. If you're signed in, the email it opens includes your account ID, so we can find your account. You can also email **guardupappp@gmail.com** with the subject "Privacy Request." We may ask a few questions to confirm who you are, and we will respond within 30 days. You can use an authorized agent if you give them written permission. If we deny your request, you can appeal by replying to our decision with the subject "Appeal." We will not treat you differently for using your rights.
 
 ## 7. How long we keep information
 
@@ -161,7 +161,7 @@ We may update this policy. If we make important changes, we will update the date
 
 ## 12. Contact us
 
-- **Email:** guardupapp@gmail.com
+- **Email:** guardupappp@gmail.com
 - **Mail:** Gabriela Sanchez (Guard Up), 612 N. Zang Blvd., Dallas, Texas 75208
 
 <p class="credit">Adapted from a template prepared by General Legal, PC (general.legal), released under CC0. It is not legal advice.</p>
